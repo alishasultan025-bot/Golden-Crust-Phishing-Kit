@@ -1,0 +1,17 @@
+From: delivery@courier-example.com
+To: staff@goldencrust.example
+Subject: Urgent! Your Bakery Delivery Is Delayed
+
+Dear Staff,
+
+Your bakery delivery package is currently on hold.
+
+You must confirm your delivery details within 30 minutes.
+
+Click here to track your package:
+http://example.com/track-order
+
+Failure to respond may result in package cancellation.
+
+Regards,
+Fake Courier Support Team

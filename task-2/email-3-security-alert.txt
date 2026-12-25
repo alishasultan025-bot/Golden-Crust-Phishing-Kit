@@ -1,0 +1,19 @@
+From: security@account-example.com
+To: staff@goldencrust.example
+Subject: URGENT! Your Bakery Account Is at Risk
+
+Dear Staff,
+
+We detected unusual activity on your bakery account.
+
+Your account access may be suspended today.
+
+Please confirm your account details immediately.
+
+Verify here:
+http://example.com/account-check
+
+Do not ignore this security warning.
+
+Regards,
+Fake Security Team

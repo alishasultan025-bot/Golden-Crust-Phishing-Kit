@@ -1,0 +1,19 @@
+From: payment@delivery-example.com
+To: staff@goldencrust.example
+Subject: URGENT! Payment Failed for Order #GC1025
+
+Dear Staff,
+
+Your bakery delivery payment for Order #GC1025 has failed.
+
+Your account will be blocked within 2 hours if you
+do not verify your payment immediately.
+
+Click here to verify payment:
+http://example.com/fake-payment
+
+Please download the attached payment_receipt.exe
+to confirm your transaction.
+
+Thank you,
+Golden Crust Payment Team

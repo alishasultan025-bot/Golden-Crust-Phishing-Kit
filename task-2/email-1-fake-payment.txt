@@ -1,0 +1,14 @@
+From: billing@payment-example.com
+To: staff@goldencrust.example
+Subject: Urgent Payment Confirmation Required
+
+Dear Bakery Staff,
+
+Your recent customer payment could not be processed.
+
+Please verify the payment immediately to avoid order cancellation.
+
+Click here: http://example.com/payment-check
+
+Thank you,
+Fake Payment Support Team
