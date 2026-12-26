@@ -4,7 +4,7 @@
 ## Project Overview
 
 This project is created for cybersecurity awareness training. It helps staff understand phishing emails, identify warning signs, and report suspicious messages safely.
-
+Phishing is when scammers send fake emails to trick people into giving away passwords or payment details.
 ## Task 1: Phishing Email Analysis
 
 - Created one fictional phishing email.
