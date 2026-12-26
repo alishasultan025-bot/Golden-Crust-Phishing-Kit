@@ -2,8 +2,7 @@
 # Phishing Awareness Sheet
 
 ## What is Phishing?
-Phishing is a cyber attack in which attackers send fake emails
-to steal personal information, passwords or payment details.
+Phishing is when scammers send fake emails to trick you into giving away passwords or payment details.
 
 ## 6 Common Warning Signs
 
