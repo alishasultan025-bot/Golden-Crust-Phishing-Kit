@@ -1,5 +1,5 @@
-From: billing@payment-example.com
-To: staff@goldencrust.example
+From: billing@payments.example.com
+To: staff@goldencrust.test
 Subject: Urgent Payment Confirmation Required
 
 Dear Bakery Staff,

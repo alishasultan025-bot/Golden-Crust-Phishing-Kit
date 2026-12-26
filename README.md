@@ -17,12 +17,22 @@ Files:
 - red-flag-analysis.md
 
 ## Task 2: Fictional Emails and Awareness Sheet
-
 - Created five fictional phishing email samples.
-- Prepared a staff awareness sheet.
-- Explained common phishing warning signs and safety practices.
+- Created separate red-flag notes for all five emails.
+- Prepared a one-page staff awareness sheet.
+- All email addresses use example.com or .test domains.
+- All links use example.com for safe demonstration.
 
-Folder: task-2
+Files:
+- task-2/email-1-fake-payment.txt
+- task-2/email-2-fake-delivery.txt
+- task-2/email-3-fake-order-cancellation.txt
+- task-2/email-4-fake-supplier-invoice.txt
+- task-2/email-5-fake-password-reset.txt
+- task-2/red-flag-notes.md
+- task-2/staff-awareness-sheet.md
+
+
 
 ## Task 3: Reporting Process
 

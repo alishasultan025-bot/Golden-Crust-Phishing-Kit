@@ -1,0 +1,17 @@
+From: orders@bakery-support.example.com
+To: staff@goldencrust.test
+Subject: Urgent! Your Bakery Order Has Been Cancelled
+
+Dear Bakery Team,
+
+Your recent bakery order has been cancelled due to a payment verification issue.
+
+Please review your order details immediately to request order restoration.
+
+Review your order:
+http://example.com/order-review
+
+Failure to respond may result in permanent order cancellation.
+
+Regards,
+Fake Order Support Team

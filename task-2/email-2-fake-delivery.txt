@@ -1,5 +1,5 @@
-From: delivery@courier-example.com
-To: staff@goldencrust.example
+From: delivery@courier.example.com
+To: staff@goldencrust.test
 Subject: Urgent! Your Bakery Delivery Is Delayed
 
 Dear Staff,

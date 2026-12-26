@@ -1,0 +1,16 @@
+From: invoices@supplier.example.com
+To: staff@goldencrust.test
+Subject: Urgent: Outstanding Supplier Invoice
+
+Dear Bakery Team,
+
+Our records show that an outstanding invoice for your recent bakery supplies requires review.
+
+Please check the attached invoice immediately.
+
+Attachment: supplier_invoice.exe
+
+Failure to review this invoice may delay future supply orders.
+
+Regards,
+Fake Supplier Billing Team
