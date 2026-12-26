@@ -10,7 +10,7 @@ This process helps staff report suspicious emails safely.
 2. Do not download attachments.
 3. Do not reply to suspicious emails.
 4. Take a screenshot of the suspicious email.
-5. Inform your manager or IT support.
+5. Inform your manager.
 6. Provide the sender address and subject.
 7. Wait for instructions from the responsible person.
 
