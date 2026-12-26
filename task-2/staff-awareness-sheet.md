@@ -26,12 +26,12 @@ to steal personal information, passwords or payment details.
    Check emails for unusual spelling and grammar.
 
 ## How to Stay Safe
-
 - Never share your password.
 - Verify payment requests through official channels.
 - Do not open suspicious attachments.
 - Report suspicious emails to your manager.
 - Delete phishing emails only after reporting them.
+- Do not reply to or forward suspicious emails to colleagues. Report them to your manager.
 
 ## Remember
 
