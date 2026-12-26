@@ -49,8 +49,7 @@ Folder: task-4
 - Gmail
 
 ## Safety Statement
-
-This project uses fictional sample data and a personal test inbox. No real customers, employees, or external systems were targeted.
+This project uses fictional sample data and a personal test inbox. No real people, customers, employees, or external systems were targeted or contacted.
 
 ## Final Conclusion
 
