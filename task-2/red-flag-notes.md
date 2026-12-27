@@ -22,7 +22,7 @@ All five emails are fictional and created for cybersecurity awareness training.
 1. Unexpected order cancellation warning.
 2. Urgent request to confirm order details.
 3. Suspicious link asking staff to restore the order.
-4. Unfamiliar sender address.
+4. The familiar display name "Golden Crust Orders" does not match the actual sender domain bakery-support.example.com.
 
 ## 4. Fake Supplier Invoice
 
