@@ -37,34 +37,27 @@ Phishing is when scammers send fake emails to trick people into giving away pass
 
 ## Task 3: Reporting Process
 
-- Created a safe phishing reporting process.
-- Prepared a results template for recording suspicious emails.
-- Included reporting steps and manager review guidance.
+- Created a staff phishing reporting guide.
+- Explained four simple reporting steps.
+- Identified the Bakery Manager as the reporting contact.
+- Prepared a results template with seven columns and two example rows.
+- Included manager review guidance.
 
 **Files:**
 - [Reporting Process](reporting-process.md)
 - [Results Template](results-template.md)
-
-## Task 4: Safe Test Inbox
-
-- Sent a safe awareness test email to my own Gmail inbox.
-- Successfully received the email.
-- No suspicious links were opened.
-- No attachments were downloaded.
-- No real users or customers were contacted.
 
 ## Tools Used
 
 - Kali Linux
 - Nano Text Editor
 - Markdown
-- Gmail
 - GitHub
 
 ## Safety Statement
 
-This project uses fictional sample data and a personal test inbox. No real people, customers, employees, or external systems were targeted or contacted.
+This project uses fictional sample data for cybersecurity awareness training. No real people, customers, employees, or external systems were targeted.
 
 ## Final Conclusion
 
-The Phishing Awareness Kit was created to help Golden Crust Bakery staff recognize phishing emails and follow safe reporting practices.
+The Phishing Awareness Kit was created to help Golden Crust Bakery staff recognize phishing emails, understand common warning signs, and follow safe reporting practices.
