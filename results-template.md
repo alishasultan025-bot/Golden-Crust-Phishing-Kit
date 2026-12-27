@@ -5,17 +5,10 @@
 
 ## Test Results
 
-| Sample Name | Sent Time | Reported Time | Action Taken | Notes |
-|---|---|---|---|---|
-| Fake Payment Request | 10:00 AM | 10:08 AM | Reported to Manager | No link clicked |
-| Fake Delivery Notice | 11:00 AM | 11:12 AM | Reported to Manager | Suspicious sender identified |
-
-## Reporting Details
-
-- **Reporting Time:** Record the time the suspicious email was reported.
-- **Reported By:** Record the test participant's name or role.
-- **Clicked Status:** Yes / No
-- **Action Taken:** Reported, deleted, or escalated.
+| Sample Name | Sent Time | Reported Time | Reported By | Clicked | Action Taken | Notes |
+|---|---|---|---|---|---|---|
+| Fake Payment Request | 10:00 AM | 10:08 AM | Test Participant 1 | No | Reported to Manager | No link clicked |
+| Fake Delivery Notice | 11:00 AM | 11:12 AM | Test Participant 2 | No | Reported to Manager | Suspicious sender identified |
 
 ## Manager Review Note
 
