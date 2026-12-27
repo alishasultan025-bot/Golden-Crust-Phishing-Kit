@@ -6,7 +6,7 @@ Phishing is when scammers send fake emails to trick you into giving away passwor
 
 ## Six Common Warning Signs
 
-1. Suspicious Sender: The sender's email address looks unfamiliar or does not match the claimed organisation.
+1. Suspicious Sender: Check whether the sender's display name matches the actual email address and domain. A familiar display name can hide an unfamiliar domain.
 
 2. Urgent Messages: Emails create pressure by demanding immediate action.
 
