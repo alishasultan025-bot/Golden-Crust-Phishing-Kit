@@ -1,4 +1,4 @@
-From: orders@bakery-support.example.com
+From: "Golden Crust Orders" <orders@bakery-support.example.com>
 To: staff@goldencrust.test
 Subject: Urgent! Your Bakery Order Has Been Cancelled
 
@@ -14,4 +14,4 @@ http://example.com/order-review
 Failure to respond may result in permanent order cancellation.
 
 Regards,
-Fake Order Support Team
+Order Support Team
