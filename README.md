@@ -40,7 +40,7 @@ Phishing is when scammers send fake emails to trick people into giving away pass
 - Created a staff phishing reporting guide.
 - Explained four simple reporting steps.
 - Identified the Bakery Manager as the reporting contact.
-- Prepared a results template with seven columns and two example rows.
+- Prepared a results template with seven columns and three example rows.
 - Included manager review guidance.
 
 **Files:**
