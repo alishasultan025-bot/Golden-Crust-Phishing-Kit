@@ -17,19 +17,19 @@ All five emails are fictional and created for cybersecurity awareness training.
 3. Unexpected delivery tracking link.
 4. Unfamiliar courier sender address.
 
-## 3. Fake Supplier Invoice
-
-1. Unexpected invoice creates confusion.
-2. Executable attachment (invoice.exe) is dangerous.
-3. Urgent request to review the invoice.
-4. Threat of account problems.
-
-## 4. Fake Order Cancellation
+## 3. Fake Order Cancellation
 
 1. Unexpected order cancellation warning.
 2. Urgent request to confirm order details.
 3. Suspicious link asking staff to restore the order.
 4. Unfamiliar sender address.
+
+## 4. Fake Supplier Invoice
+
+1. Unexpected invoice creates confusion.
+2. Executable attachment (supplier_invoice.exe) is dangerous.
+3. Urgent request to review the invoice.
+4. Threat of delayed future supply orders.
 
 ## 5. Fake Password Reset
 
@@ -44,7 +44,9 @@ All five emails are fictional and created for cybersecurity awareness training.
 - Do not open unexpected attachments.
 - Never share passwords.
 - Verify unexpected requests through trusted channels.
-- Report suspicious emails to the manager.
+- Report suspicious emails to your manager.
+- Delete phishing emails only after reporting them.
+- Do not reply to or forward suspicious emails to colleagues.
 
 ## Safety Statement
 
