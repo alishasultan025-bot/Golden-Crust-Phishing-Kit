@@ -35,6 +35,14 @@ All testing was performed using my own email account. No other person, customer,
 
 The email appeared in my Gmail inbox successfully. It contained an urgent payment verification request and an external link. No Gmail warning banner was visible.
 
+**What This Means for Golden Crust Bakery:**
+
+Gmail displayed no warning banner for this email. Staff cannot rely only on Gmail warnings to identify suspicious messages.
+
+**Advice for Staff:**
+
+Staff should check the sender's full email address, not just the display name. They should verify unexpected payment requests through a trusted official contact method before taking action. Suspicious emails should be reported to the responsible IT or security contact.
+
 ### Test 2: Delayed Bakery Delivery
 
 - Date: 28 December 2026
@@ -50,6 +58,14 @@ The email appeared in my Gmail inbox successfully. It contained an urgent paymen
 **Observation:**
 
 The second email was successfully delivered to my own Gmail inbox. It used urgency and a delivery-related message to encourage the recipient to take action. No Gmail warning banner was visible.
+
+**What This Means for Golden Crust Bakery:**
+
+Gmail displayed no warning banner for this email. Staff cannot rely only on Gmail warnings to identify suspicious messages.
+
+**Advice for Staff:**
+
+Staff should check the sender's full email address, not just the display name. They should verify unexpected delivery requests through a trusted official contact method before taking action. Suspicious emails should be reported to the responsible IT or security contact.
 
 ## 4. Results Summary
 
