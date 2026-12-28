@@ -1,46 +1,28 @@
 # Golden Crust Bakery
-# Phishing Awareness Test – Results Template
+# Phishing Awareness Test – Results
 
 ## 1. Purpose
 
-This document records the results of two phishing-awareness emails tested using my own Gmail inbox.
+This file provides a reference to the official Task 4 phishing-awareness test results.
 
-The tests were conducted safely using my personal test inbox. No Golden Crust Bakery staff email accounts or business mailboxes were used.
+To avoid duplicate records and confusion, the complete test results are maintained in the Task 4 folder.
 
-## 2. Test Results
+## 2. Official Task 4 Results
 
-| Test No. | Date | Time | Email Subject | Sender | Delivered | Warning Banner | Link Clicked | Sensitive Information Entered |
-|---|---|---|---|---|---|---|---|---|
-| Test 1 | 28 December 2026 | 1:50 AM | Urgent Payment Confirmation Required | Alisha Sultan (Own Gmail Account) | Yes | No | No | No |
-| Test 2 | 28 December 2026 | 2:02 AM | Urgent! Your Bakery Delivery Is Delayed | Alisha Sultan (Own Gmail Account) | Yes | No | No | No |
+The official test results include:
 
-## 3. Manager Review Note
+- Test Results Table
+- Email Observations
+- Overall Findings
+- Lessons Learned
+- Manager Review Note
+- Safety Confirmation
+- Conclusion
 
-The manager should review both test results and check whether the emails displayed any security warning banners.
+**Official Results File:** [Task 4: Test Results](task-4/results-template.md)
 
-A warning banner is a security message displayed by an email service to alert users that an email may be suspicious or unsafe.
+## 3. Record Management Note
 
-The absence of a warning banner does not mean that an email is safe.
+The `task-4/results-template.md` file is the authoritative record for Task 4.
 
-If an employee clicks a suspicious link, the manager should:
-
-- Ask the employee to stop interacting with the suspicious email.
-- Check whether any sensitive information was entered.
-- Preserve the suspicious email as evidence.
-- Report the incident to the responsible IT or security contact.
-
-If a password or other sensitive information was entered, arrange an immediate password change through the official website and notify the IT or security contact.
-
-If a file was downloaded or opened, seek technical assistance before using the device further.
-
-The manager should document the incident and record the action taken.
-
-## 4. Safety Reminder
-
-These tests were conducted using my own Gmail test inbox.
-
-No Golden Crust Bakery staff or customers were targeted.
-
-No real staff credentials or sensitive business information were collected.
-
-Only authorised and controlled self-testing was performed.
+Please refer to that file for the complete and current test results. This root file is retained as a reference to avoid maintaining duplicate test records.
