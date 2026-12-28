@@ -8,6 +8,7 @@ This guide explains how staff should identify and report suspicious emails safel
 
 ### 1. NOTICE
 Check unexpected emails for suspicious sender addresses, urgent requests, unusual payment instructions, and unfamiliar links or attachments.
+Important: Do not trust the sender's display name alone. Open the sender details and check the full email address and domain. A familiar display name can be used with a different or suspicious email address.
 
 ### 2. DO NOT CLICK
 Do not click suspicious links, download attachments, reply to the sender, or share personal information.
