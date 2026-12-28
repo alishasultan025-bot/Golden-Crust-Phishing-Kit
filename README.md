@@ -47,10 +47,25 @@ Phishing is when scammers send fake emails to trick people into giving away pass
 - [Reporting Process](reporting-process.md)
 - [Results Template](results-template.md)
 
+## Task 4: Safe Test Inbox
+
+- Sent two fictional phishing-awareness emails to my own Gmail test inbox.
+- Recorded the date and time of both email deliveries.
+- Observed sender details, email subjects, link text, and warning banners.
+- Completed the test results table based on the observations.
+- No links were clicked, and no sensitive information was entered.
+- Only my own Gmail inbox was used for testing.
+- No other person, real company, website, or external system was contacted or tested.
+
+**Task 4 Files:**
+- [Test Inbox Run Record](task-4/test-inbox-run-record.md)
+- [Test Results](task-4/results-template.md)
+
 ## Tools Used
 
 - Kali Linux
 - Nano Text Editor
+- Gmail
 - Markdown
 - GitHub
 
