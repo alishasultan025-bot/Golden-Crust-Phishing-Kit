@@ -40,12 +40,9 @@ Phishing is when scammers send fake emails to trick people into giving away pass
 - Created a staff phishing reporting guide.
 - Explained four simple reporting steps.
 - Identified the Bakery Manager as the reporting contact.
-- Prepared a results template with seven columns and three example rows.
-- Included manager review guidance.
 
-**Files:**
+**File:**
 - [Reporting Process](reporting-process.md)
-- [Task 3 Results Template](results-template.md)
 
 ## Task 4: Safe Test Inbox
 
@@ -60,6 +57,8 @@ Phishing is when scammers send fake emails to trick people into giving away pass
 **Task 4 Files:**
 - [Test Inbox Run Record](task-4/test-inbox-run-record.md)
 - [Test Results](task-4/results-template.md)
+
+The root `results-template.md` file is retained as a pointer to the official Task 4 results file to avoid duplicate records.
 
 ## Tools Used
 
