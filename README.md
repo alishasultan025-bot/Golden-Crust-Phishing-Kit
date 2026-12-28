@@ -1,5 +1,5 @@
 # Golden Crust Bakery
-# Phishing Awareness Kit
+## Phishing Awareness Kit
 
 ## Project Overview
 
