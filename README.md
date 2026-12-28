@@ -45,7 +45,7 @@ Phishing is when scammers send fake emails to trick people into giving away pass
 
 **Files:**
 - [Reporting Process](reporting-process.md)
-- [Results Template](results-template.md)
+- [Task 3 Results Template](results-template.md)
 
 ## Task 4: Safe Test Inbox
 
