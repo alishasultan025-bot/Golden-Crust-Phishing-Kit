@@ -59,7 +59,16 @@ Phishing is when scammers send fake emails to trick people into giving away pass
 - [Test Results](task-4/results-template.md)
 
 The root `results-template.md` file is retained as a pointer to the official Task 4 results file to avoid duplicate records.
+## Task 5: Manager Handover
 
+- Prepared a manager-friendly handover note.
+- Explained the purpose and contents of the awareness kit.
+- Included staff safety advice and the phishing reporting process.
+- Identified the Bakery Manager as the first reporting contact.
+- Summarised the safe testing process and results.
+
+**File:**
+- [Manager Handover Note](task-5/handover-note.md)
 ## Tools Used
 
 - Kali Linux
@@ -67,6 +76,8 @@ The root `results-template.md` file is retained as a pointer to the official Tas
 - Gmail
 - Markdown
 - GitHub
+
+
 
 ## Safety Statement
 
