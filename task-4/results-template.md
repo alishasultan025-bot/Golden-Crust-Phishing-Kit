@@ -45,7 +45,7 @@ This document records the results of two fictional phishing-awareness emails tes
 
 ## 5. Lessons Learned
 
-This exercise helped me understand how phishing emails use urgent messages and unexpected links to encourage users to take action. Checking sender details, email subjects, suspicious links, and warning banners is important before interacting with emails.
+This exercise helped me understand how phishing emails use urgent messages and unexpected links to encourage users to take action. Checking sender details, email subjects, suspicious links, and warning banners is important before interacting with emails. Both test emails appeared without Gmail warning banners. This taught me that users should not rely only on email warnings. They should independently check sender details and links carefully before trusting or interacting with an email.
 
 ## 6. Safety Confirmation
 
