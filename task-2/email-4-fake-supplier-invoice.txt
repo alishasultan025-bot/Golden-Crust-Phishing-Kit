@@ -13,4 +13,4 @@ Attachment: supplier_invoice.exe
 Failure to review this invoice may delay future supply orders.
 
 Regards,
-Fake Supplier Billing Team
+Supplier Billing Team

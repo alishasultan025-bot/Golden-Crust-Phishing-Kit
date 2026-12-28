@@ -14,4 +14,4 @@ http://example.com/track-order
 Failure to respond may result in package cancellation.
 
 Regards,
-Fake Courier Support Team
+Courier Support Team

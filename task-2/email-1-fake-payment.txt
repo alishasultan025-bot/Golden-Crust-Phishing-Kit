@@ -11,4 +11,4 @@ Please verify the payment immediately to avoid order cancellation.
 Click here: http://example.com/payment-check
 
 Thank you,
-Fake Payment Support Team
+Payment Support Team
