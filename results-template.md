@@ -1,26 +1,46 @@
 # Golden Crust Bakery
 # Phishing Awareness Test – Results Template
 
-**Purpose:** This template is for fictional examples or safe self-test records only. No real staff or customers should be targeted.
+## 1. Purpose
 
-## Test Results
+This document records the results of two phishing-awareness emails tested using my own Gmail inbox.
 
-| Sample Name | Sent Time | Reported Time | Reported By | Clicked | Action Taken | Notes |
-|---|---|---|---|---|---|---|
-| Fake Payment Request | 10:00 AM | 10:08 AM | Test Participant 1 | No | Reported to Manager | No link clicked |
-| Fake Delivery Notice | 11:00 AM | 11:12 AM | Test Participant 2 | No | Reported to Manager | Suspicious sender identified |
-| Fake Password Reset | 12:00 PM | 12:05 PM | Test Participant 3 | Yes | Informed Manager immediately | Link clicked, but no information entered |
+The tests were conducted safely using my personal test inbox. No Golden Crust Bakery staff email accounts or business mailboxes were used.
 
-## Manager Review Note
+## 2. Test Results
 
-The manager should review each phishing report and take appropriate action.
+| Test No. | Date | Time | Email Subject | Sender | Delivered | Warning Banner | Link Clicked | Sensitive Information Entered |
+|---|---|---|---|---|---|---|---|---|
+| Test 1 | 28 December 2026 | 1:50 AM | Urgent Payment Confirmation Required | Alisha Sultan (Own Gmail Account) | Yes | No | No | No |
+| Test 2 | 28 December 2026 | 2:02 AM | Urgent! Your Bakery Delivery Is Delayed | Alisha Sultan (Own Gmail Account) | Yes | No | No | No |
 
-If an employee clicks a suspicious link, the manager should first ask them to stop interacting with the email and check whether they entered any sensitive information.
+## 3. Manager Review Note
 
-- If no information was entered, preserve the suspicious email and report the incident to the responsible IT or security contact.
-- If a password or sensitive information was entered, arrange an immediate password change through the official website and notify the IT or security contact.
-- If a file was downloaded or opened, seek technical assistance before using the device further.
+The manager should review both test results and check whether the emails displayed any security warning banners.
+
+A warning banner is a security message displayed by an email service to alert users that an email may be suspicious or unsafe.
+
+The absence of a warning banner does not mean that an email is safe.
+
+If an employee clicks a suspicious link, the manager should:
+
+- Ask the employee to stop interacting with the suspicious email.
+- Check whether any sensitive information was entered.
+- Preserve the suspicious email as evidence.
+- Report the incident to the responsible IT or security contact.
+
+If a password or other sensitive information was entered, arrange an immediate password change through the official website and notify the IT or security contact.
+
+If a file was downloaded or opened, seek technical assistance before using the device further.
 
 The manager should document the incident and record the action taken.
 
-**Reminder:** These are fictional training records. Replace example entries only with results from an authorised self-test.
+## 4. Safety Reminder
+
+These tests were conducted using my own Gmail test inbox.
+
+No Golden Crust Bakery staff or customers were targeted.
+
+No real staff credentials or sensitive business information were collected.
+
+Only authorised and controlled self-testing was performed.
