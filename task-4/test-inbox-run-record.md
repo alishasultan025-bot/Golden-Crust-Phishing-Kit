@@ -61,7 +61,7 @@ The emails contained urgency-based messages and suspicious-looking external link
 
 This exercise helped me understand how fictional phishing emails appear in a real email client. I learned that urgent payment requests, delivery warnings and unexpected links can be warning signs of phishing.
 
-I also learned the importance of checking sender details, email subjects and warning banners before interacting with messages.
+I also learned the importance of checking sender details, email subjects and warning banners before interacting with messages.Since Gmail displayed no warning banners for either test email, I learned that users should independently check sender details and links before trusting or interacting with an email. Email warning banners should not be the only way to identify phishing attempts.
 
 ## 6. Safety Measures
 
