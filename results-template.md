@@ -15,7 +15,6 @@ The official test results include:
 - Email Observations
 - Overall Findings
 - Lessons Learned
-- Manager Review Note
 - Safety Confirmation
 - Conclusion
 
