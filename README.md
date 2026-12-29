@@ -1,4 +1,4 @@
-cat > README.md <<'EOF'
+
 # Golden Crust Bakery
 ## Phishing Awareness Kit
 
@@ -16,8 +16,8 @@ Phishing is when scammers send fake emails to trick people into giving away pass
 - Suggested safe actions to avoid phishing attacks.
 
 **Files:**
-- [Sample Phishing Email](sample-phishing-email.txt)
-- [Red Flag Analysis](red-flag-analysis.md)
+- [Sample Phishing Email](task-1/sample-phishing-email.txt)
+- [Red Flag Analysis](task-1/red-flag-analysis.md)
 
 ## Task 2: Fictional Emails and Awareness Sheet
 
@@ -98,4 +98,4 @@ This project uses fictional sample data for cybersecurity awareness training. Te
 The Golden Crust Bakery Phishing Awareness Kit was created to help staff recognize phishing emails, understand common warning signs, avoid unsafe actions, and follow safe reporting practices.
 
 All five project tasks have been documented and organised in the GitHub repository.
-EOF
+
