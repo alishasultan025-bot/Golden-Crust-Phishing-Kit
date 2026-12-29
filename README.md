@@ -1,3 +1,4 @@
+cat > README.md <<'EOF'
 # Golden Crust Bakery
 ## Phishing Awareness Kit
 
@@ -97,3 +98,4 @@ This project uses fictional sample data for cybersecurity awareness training. Te
 The Golden Crust Bakery Phishing Awareness Kit was created to help staff recognize phishing emails, understand common warning signs, avoid unsafe actions, and follow safe reporting practices.
 
 All five project tasks have been documented and organised in the GitHub repository.
+EOF
