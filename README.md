@@ -3,16 +3,16 @@
 
 ## Project Overview
 
-This project is created for cybersecurity awareness training. It helps staff understand phishing emails, identify warning signs, and report suspicious messages safely.
+This project is created for cybersecurity awareness training. It helps Golden Crust Bakery staff understand phishing emails, identify warning signs, and report suspicious messages safely.
 
-Phishing is when scammers send fake emails to trick people into giving away passwords or payment details.
+Phishing is when scammers send fake emails to trick people into giving away passwords, personal information, or payment details.
 
 ## Task 1: Phishing Email Analysis
 
 - Created one fictional phishing email.
 - Identified six phishing red flags.
 - Explained why each warning sign is suspicious.
-- Suggested safe actions.
+- Suggested safe actions to avoid phishing attacks.
 
 **Files:**
 - [Sample Phishing Email](sample-phishing-email.txt)
@@ -23,8 +23,8 @@ Phishing is when scammers send fake emails to trick people into giving away pass
 - Created five fictional phishing email samples.
 - Created separate red-flag notes for all five emails.
 - Prepared a one-page staff awareness sheet.
-- All email addresses use example.com or .test domains.
-- All links use example.com for safe demonstration.
+- Used example.com and .test domains for fictional email examples.
+- Used safe example.com links for demonstration.
 
 **Files:**
 - [Fake Payment Email](task-2/email-1-fake-payment.txt)
@@ -40,6 +40,7 @@ Phishing is when scammers send fake emails to trick people into giving away pass
 - Created a staff phishing reporting guide.
 - Explained four simple reporting steps.
 - Identified the Bakery Manager as the reporting contact.
+- Explained how staff should report suspicious emails safely.
 
 **File:**
 - [Reporting Process](reporting-process.md)
@@ -50,13 +51,15 @@ Phishing is when scammers send fake emails to trick people into giving away pass
 - [Test Inbox Run Record](task-4/test-inbox-run-record.md)
 - [Test Results](task-4/results-template.md)
 
+**Testing Activities:**
 - Sent two fictional phishing-awareness emails to my own Gmail test inbox.
 - Recorded the date and time of both email deliveries.
 - Observed sender details, email subjects, link text, and warning banners.
-- Completed the test results table based on the observations.
-- No links were clicked, and no sensitive information was entered.
+- Completed the test results table based on observations.
+- No suspicious links were clicked.
+- No sensitive information was entered.
 - Only my own Gmail inbox was used for testing.
-- No other person, real company, website, or external system was contacted or tested.
+- No other person, real company, or external system was contacted or tested.
 
 The root `results-template.md` file is retained as a pointer to the official Task 4 results file to avoid duplicate records.
 
@@ -71,6 +74,12 @@ The root `results-template.md` file is retained as a pointer to the official Tas
 **File:**
 - [Manager Handover Note](task-5/handover-note.md)
 
+## Demo Recording
+
+A 2–3 minute screen recording demonstrating the Golden Crust Bakery Phishing Awareness Kit and the test run.
+
+**[Watch the Project Demo Recording](https://drive.google.com/file/d/1Bf4FwvIb3_ToldMUpkymnF9J_D1l1OWo/view?usp=sharing)**
+
 ## Tools Used
 
 - Kali Linux
@@ -81,8 +90,10 @@ The root `results-template.md` file is retained as a pointer to the official Tas
 
 ## Safety Statement
 
-This project uses fictional sample data for cybersecurity awareness training. No real people, customers, employees, or external systems were targeted.
+This project uses fictional sample data for cybersecurity awareness training. Testing was limited to a personal Gmail test inbox. No real people, customers, employees, or external systems were targeted or contacted.
 
 ## Final Conclusion
 
-The Phishing Awareness Kit was created to help Golden Crust Bakery staff recognize phishing emails, understand common warning signs, and follow safe reporting practices.
+The Golden Crust Bakery Phishing Awareness Kit was created to help staff recognize phishing emails, understand common warning signs, avoid unsafe actions, and follow safe reporting practices.
+
+All five project tasks have been documented and organised in the GitHub repository.
